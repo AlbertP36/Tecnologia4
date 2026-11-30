@@ -6,7 +6,9 @@ En este apartado de el cuaderno voy a redactar y trabajar con algunos componente
 
 # Resistencias.
 
-# Resistencias fijas.
+## Resistencias fijas.
+
+### Resistencia
 
 Son componentes que sirven para limitar la corriente eléctrica que pasa por un circuito con fines como proteger un diodo LED , dividir la tensión eléctrica de el circuito y proteger la red de cortocircuitos. Se llaman fijas porque su valor de resistencia no se puede cambiar. En un diagrama se representan como un rectángulo , y su resistencia de mide en ohmios Ω. Dentro de la resistencia hay un cable enrollado que es el que hace que funciona pero esta cubierto por recubrimiento aislante que puede ser de diferentes maneras pero este recubrimiento tiene una serie de bandas de colores que nos dicen el valor de la resistencia.
 
@@ -16,15 +18,15 @@ Son componentes que sirven para limitar la corriente eléctrica que pasa por un 
 
 Hemos medido resistencias en clase en mi caso mi resistencia tenia el valor de 3000 Ω.
 
-# Resistencias Variables.
+## Resistencias Variables.
 
-# LDR.
+### LDR.
 
 El LDR es un componente electrónico que aumenta o disminuye la resistencia según la intensidad lumínica del ambiente que detecte , funciona usando el material del sulfuro de cadmio que en la oscuridad Los electrones del material permanecen fijos en su banda de valencia, por lo que el componente ofrece una resistencia eléctrica muy alta de megaohmios. Al recibir luz los fotones chocan contra el material y transfieren energía a los electrones, liberándolos hacia la banda de conducción. Su símbolo en un diagrama es el de la resistencia pero con dos flechas apuntando desde arriba de manera diagonal. Los LDR se pueden usar para por ejemplo encender una luz cuando sea de noche o cerrar una puerta de un local por la noche.
 
 <img width="600" height="451" alt="image" src="https://github.com/user-attachments/assets/7aff4d99-6ce9-4c89-9f2f-ab4914fcd4fe" />
 
-# Potenciometro
+### Potenciómetro
 
 El potenciómetro es un componente electrónico que permite aumentar o disminuir la resistencia eléctrica de forma manual mediante un mando giratorio o deslizante. Funciona utilizando una pista de material resistivo y un contacto móvil llamado cursor, que se desplaza sobre ella. Al girar o mover el cursor, cambia la longitud de la pista resistiva por la que circula la corriente, modificando así el valor de la resistencia eléctrica. Su símbolo en un diagrama es el de una resistencia con una flecha diagonal que apunta hacia ella, representando el cursor móvil. Los potenciómetros se pueden usar, por ejemplo, para regular el volumen de un altavoz, controlar la intensidad de una luz o ajustar la velocidad de un motor.
 
@@ -33,6 +35,7 @@ El potenciómetro es un componente electrónico que permite aumentar o disminuir
 # Condensador 
 
 El condensador es un componente electrónico que almacena energía eléctrica en forma de campo eléctrico y puede liberarla cuando sea necesario. Está formado por dos placas metálicas conductoras separadas por un material aislante llamado dieléctrico. Cuando se conecta a una fuente de alimentación, una de las placas acumula cargas positivas y la otra cargas negativas, creando una diferencia de potencial entre ellas. Su capacidad para almacenar carga se mide en faradios . Su símbolo en un diagrama es el de dos líneas paralelas separadas entre sí. Los condensadores se pueden usar, por ejemplo, para almacenar energía temporalmente haciendo que por ejemplo un LED se apague lentamente , estabilizar la tensión de un circuito o ayudar al funcionamiento de motores eléctricos.
+
 También hicimos una practica donde el teníamos cuanto tardaba un diodo Led en apagarse completamente : El mío tardo mas o menos 3,20 segundos
 
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/65ed7001-51c3-4aba-8d40-f7dff5add574" />
