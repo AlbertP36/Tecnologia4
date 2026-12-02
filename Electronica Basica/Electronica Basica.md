@@ -8,14 +8,14 @@ En este apartado de el cuaderno voy a redactar y trabajar con algunos componente
 
 .
 
-.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d52f56b7-662b-4998-a127-dbc7a598c469" />
 
 
 ## Resistencias fijas.
 
-.
+Las resistencias fijas son aquellas que tienen un valor establecido y no se puede cambiar.
 
-.
+<img width="400" height="366" alt="image" src="https://github.com/user-attachments/assets/42315b2e-b294-4db7-85d8-be671d5f5fef" />
 
 
 ### Resistencia
@@ -32,9 +32,10 @@ Hemos medido resistencias en clase usando la tabla con valores , en mi caso mi r
 
 ## Resistencias Variables.
 
-.
+Las resistencias variables son resistencias que pueden cambiar su valor si se cumplen diferentes condiciones .
 
-.
+<img width="400" height="366" alt="image" src="https://github.com/user-attachments/assets/5d4537c4-c29e-4af6-860e-7e6fda662b86" />
+
 
 
 ### LDR.
