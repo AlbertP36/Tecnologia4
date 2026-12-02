@@ -4,7 +4,8 @@
 
 Los TelecoGames o la Olimpiada Nacional de Telecomunicaciones son una competición académica y tecnológica dirigida a estudiantes de ESO, Bachillerato y FP en España. Los participantes en equipo deben desarrollar un prototipo o proyecto basado en tecnología con sensores, robótica o programación que resuelva un problema real alineado con los ODS de la ONU. Cada edición suele centrarse en un ODS específico pero parece que no hay que centrarse en eso en cuanto yo se.
 
-# Idea Individual
+
+## Idea Individual
 
 Para participar en este evento esta es mi idea personal : Una Maceta de Auto riego , esta idea viene de el problema de la gente que olvida regar sus macetas y esta idea podrá darle una vida mejor a las plantas y ayudar a los humanos con esta tarea , la maceta funciona regando las plantas automáticamente cuando la tierra está seca. Utiliza un sensor de humedad para detectar cuándo la planta necesita agua y activa una pequeña bomba de agua para regarla , con esta idea viene cumple los objetivos de los OODS : 2 , 3 , 6 , 13 y 15 a lo máximo.
 
@@ -15,7 +16,8 @@ Para realizar esta idea se usara un sistema con una placa arduino que controlara
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/e90d174c-3db3-4766-a2a4-79e618014044" /> 
 (Foto hecha por ChatGpt)
 
-# Idea Grupal
+
+## Idea Grupal
 
 Mi grupo Dani , Alex , Adrián y yo  hemos decidido llevar a cabo para las olimpiadas la idea de Dani como base sin embargo con algunas modificaciones y ideas del resto de los miembros de el equipo : 
 
