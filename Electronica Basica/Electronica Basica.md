@@ -2,11 +2,13 @@
 
 <img width="600" height="398" alt="image" src="https://github.com/user-attachments/assets/63fd44f8-9b9f-464e-abe9-95a3cb748b70" />
 
-En este apartado de el cuaderno voy a redactar y trabajar con algunos componentes electrónicos analógicos básicos y incluso mas avanzados y hablar sobre sus cualidades:
+En este apartado de el cuaderno voy a redactar y trabajar con algunos componentes electrónicos analógicos básicos y incluso mas avanzados y hablar sobre sus cualidades: (Añadir)
 
 # Resistencias.
 
 ## Resistencias fijas.
+
+.
 
 ### Resistencia
 
@@ -16,13 +18,19 @@ Son componentes que sirven para limitar la corriente eléctrica que pasa por un 
 
 <img width="2000" height="1125" alt="image" src="https://github.com/user-attachments/assets/faa658d1-1fbd-4263-8a26-6d065713fc7b" />
 
-Hemos medido resistencias en clase en mi caso mi resistencia tenia el valor de 3000 Ω.
+#### Practica
+
+Hemos medido resistencias en clase usando la tabla con valores , en mi caso mi resistencia tenia el valor de 3000 Ω como se puede comprobar en la foto , comprobé esta solución al ver la foto de los cálculos de la resistencia según el color de banda.
 
 ## Resistencias Variables.
 
 ### LDR.
 
 El LDR es un componente electrónico que aumenta o disminuye la resistencia según la intensidad lumínica del ambiente que detecte , funciona usando el material del sulfuro de cadmio que en la oscuridad Los electrones del material permanecen fijos en su banda de valencia, por lo que el componente ofrece una resistencia eléctrica muy alta de megaohmios. Al recibir luz los fotones chocan contra el material y transfieren energía a los electrones, liberándolos hacia la banda de conducción. Su símbolo en un diagrama es el de la resistencia pero con dos flechas apuntando desde arriba de manera diagonal. Los LDR se pueden usar para por ejemplo encender una luz cuando sea de noche o cerrar una puerta de un local por la noche.
+
+#### Practica 
+
+En la clase hemos hecho una practica con la LDR , teníamos que medir la resistencia de la LDR usando un polímetro en dos lugares de la clase , cerca de la ventana y lejos en un lugar mas oscuros, estos son mis resultados : 1,5 Ω en el lado luminoso y en el lado oscuro 8,5 Ω , este resultado es lógico ya que he usado 20 K en el polímetro y por que al aumentar la luz baja la resistencia.
 
 <img width="600" height="451" alt="image" src="https://github.com/user-attachments/assets/7aff4d99-6ce9-4c89-9f2f-ab4914fcd4fe" />
 
