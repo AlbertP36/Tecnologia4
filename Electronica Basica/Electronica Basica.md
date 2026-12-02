@@ -2,7 +2,7 @@
 
 <img width="600" height="398" alt="image" src="https://github.com/user-attachments/assets/63fd44f8-9b9f-464e-abe9-95a3cb748b70" />
 
-En este apartado de el cuaderno voy a redactar y trabajar con algunos componentes electrónicos analógicos básicos y incluso mas avanzados y hablar sobre sus cualidades: (Añadir)
+En este apartado de el cuaderno voy a redactar y trabajar con algunos componentes electrónicos analógicos básicos y incluso mas avanzados y hablar sobre sus cualidades: (Añadir explicacion)
 
 # Resistencias.
 
