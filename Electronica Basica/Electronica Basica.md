@@ -61,7 +61,9 @@ El condensador es un componente electrónico que almacena energía eléctrica en
 
 #### Practica
 
-También hicimos una practica donde el teníamos que elaborar un circuito para ver cuanto tardaba un diodo Led en apagarse completamente usando un condensador para que el led se apague lentamente : El mío tardo mas o menos 3,20 segundos. (No pude grabarlo / no encuentro el video)
+También hicimos una practica donde el teníamos que elaborar un circuito para ver cuanto tardaba un diodo Led en apagarse completamente usando un condensador para que el led se apague lentamente : El mío tardo mas o menos 3,20 segundos.
+
+(Video)
 
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/65ed7001-51c3-4aba-8d40-f7dff5add574" />
 
