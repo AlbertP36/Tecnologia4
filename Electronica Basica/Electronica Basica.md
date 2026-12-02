@@ -6,7 +6,7 @@ En este apartado de el cuaderno voy a redactar y trabajar con algunos componente
 
 # Resistencias.
 
-.
+En tecnología y electricidad, una resistencia es la oposición que presenta un material al paso de la corriente eléctrica. También se llama así al componente electrónico diseñado específicamente para cumplir esta función dentro de un circuito.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d52f56b7-662b-4998-a127-dbc7a598c469" />
 
@@ -35,8 +35,6 @@ Hemos medido resistencias en clase usando la tabla con valores , en mi caso mi r
 Las resistencias variables son resistencias que pueden cambiar su valor si se cumplen diferentes condiciones .
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fc260c55-484e-49d0-81ce-3806ac32ee86" />
-
-
 
 
 ### LDR.
