@@ -34,7 +34,8 @@ Hemos medido resistencias en clase usando la tabla con valores , en mi caso mi r
 
 Las resistencias variables son resistencias que pueden cambiar su valor si se cumplen diferentes condiciones .
 
-<img width="400" height="366" alt="image" src="https://github.com/user-attachments/assets/5d4537c4-c29e-4af6-860e-7e6fda662b86" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fc260c55-484e-49d0-81ce-3806ac32ee86" />
+
 
 
 
