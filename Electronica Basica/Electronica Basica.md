@@ -86,13 +86,24 @@ El diodo LED es un componente electrónico que permite el paso de la corriente e
 
 El transistor es un componente electrónico que permite controlar el paso de la corriente eléctrica y puede funcionar como interruptor o amplificador de señales. Está formado por tres partes llamadas base, colector y emisor, que permiten regular el funcionamiento de la corriente. Cuando recibe una pequeña corriente o señal en la base, puede controlar una corriente mayor que circula entre el colector y el emisor. De esta manera, puede dejar pasar o interrumpir la corriente eléctrica según cómo esté conectado y la señal que reciba. Su símbolo en un diagrama está formado por tres conexiones, que representan la base, el colector y el emisor, y una flecha que indica el sentido de la corriente en el emisor. Los transistores se pueden usar, por ejemplo, para encender y apagar dispositivos electrónicos, aumentar el volumen de los sonidos, controlar motores, procesar señales y formar parte de ordenadores, teléfonos móviles y muchos otros aparatos electrónicos.
 
+<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/606377dd-e9e7-4a02-932d-0d34872d494b" />
 
 #### Practica
 
 En clase hemos hecho una practica que consiste en medir el valor del transistor , consistía en ver con el polímetro de que clase era nuestro transistor usando el polímetro , el mío era: NPN y tenia un valor máximo de 22 , el colector era el izquierdo el base era el central y el emisor era el derecho.
 
-<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/606377dd-e9e7-4a02-932d-0d34872d494b" />
+<img width="4000" height="2250" alt="20261119_131014" src="https://github.com/user-attachments/assets/7b81e63f-9ecc-4b5b-95b4-87629649cf31" />
 
 
 # Relés
+
+El relé es un componente electromecánico y electromagnético que funciona como un interruptor o conmutador controlado mediante electricidad y un electroiman. Su función principal es permitir abrir o cerrar un circuito eléctrico utilizando una pequeña corriente para controlar otra de mayor potencia. Está formado por una bobina, unos contactos eléctricos y una parte móvil que se activa cuando recibe corriente. Cuando la bobina recibe electricidad, genera un campo magnético que mueve los contactos y permite que la corriente pase o se interrumpa. Cuando deja de recibir corriente, los contactos vuelven a su posición inicial. Los relés se utilizan, por ejemplo, para controlar luces, motores y otros aparatos eléctricos, automatizar máquinas y proteger o controlar circuitos eléctricos.
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/2e5d6c2e-f884-4687-b57b-4d8504008c77" />
+
+#### Practica 
+
+La practica consiste en hacer un circuito igual que el de el encendido de las ciudades , usando distintos componentes.
+
+<img width="1069" height="394" alt="image" src="https://github.com/user-attachments/assets/76e27456-b4c0-4a44-b4b5-a1dbdbcab25b" />
 
